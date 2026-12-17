@@ -1,6 +1,4 @@
-﻿# PT Enviro Cipta Lestari Profile Website
-
-> **Languages:** [English Documentation](./ENG/%28ENG%29%20Index.md) | [Dokumentasi Bahasa Indonesia](./IDN/%28IDN%29%20Index.md)
+# PT Enviro Cipta Lestari Profile Website
 
 Official B2B corporate profile website for **PT. Enviro Cipta Lestari**, a specialist in Hazardous and Toxic (B3) waste management, transportation, collection, and maritime tank cleaning operating across Batam, Dumai, and Tanjung Balai Karimun.
 
